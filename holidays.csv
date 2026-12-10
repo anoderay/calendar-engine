@@ -1,0 +1,14 @@
+# Holidays: rule;label
+# A rule is either a fixed date "MM-DD"
+# or an offset in days from Easter Sunday: "easter+1", "easter-2"
+# Default: Germany, Hesse
+01-01;Neujahr
+easter-2;Karfreitag
+easter+1;Ostermontag
+05-01;Erster Mai
+easter+39;Christi Himmelfahrt
+easter+50;Pfingstmontag
+easter+60;Fronleichnam
+10-03;Tag der Deutschen Einheit
+12-25;Erster Weihnachtstag
+12-26;Zweiter Weihnachtstag

@@ -1,0 +1,6 @@
+# Custom days (birthdays, anniversaries, ...): rule;label
+# Same rules as holidays.csv, plus "YYYY-MM-DD" for one-off dates.
+# "MM-DD" repeats every year (a yearly 02-29 only shows up in leap years).
+# Examples (remove the "#" to enable):
+#03-14;Geburtstag Anna
+#2026-09-12;Hochzeit Max und Lena

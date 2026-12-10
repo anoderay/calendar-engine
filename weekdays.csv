@@ -1,0 +1,8 @@
+# Weekdays: number;full name;short name (short name is used by the "line" layout)
+1;Montag;Mo
+2;Dienstag;Di
+3;Mittwoch;Mi
+4;Donnerstag;Do
+5;Freitag;Fr
+6;Samstag;Sa
+7;Sonntag;So
